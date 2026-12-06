@@ -47,7 +47,7 @@ const Navbars = () => {
         }}>Services</li>
         <li onClick={() => {
           setMenuOpen(false);
-          // navigate('/contact');
+          navigate('/contact');
         }}>Contact</li>
         {token && user ? (
           <li onClick={() => { setMenuOpen(false); navigate('/profile'); }} >Profile</li>

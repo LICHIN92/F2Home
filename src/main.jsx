@@ -25,6 +25,11 @@ import Edit_Item from './pages/Edit_item/Edit_Item'
 import EditProduct from './pages/EditProduct/EditProduct'
 import About from './pages/about/About'
 import Users from './pages/Users/Users'
+import Contact from './pages/Contact/Contact'
+
+// import "bootstrap-icons/font/bootstrap-icons.css";
+// import 'bootstrap/dist/css/bootstrap.min.css'
+// import 'bootstrap/dist/js/bootstrap.bundle.min.js'
 
 // const user=useSelector(state=>state.user)
 const router = createBrowserRouter([
@@ -82,6 +87,10 @@ const router = createBrowserRouter([
       {
         path:'/about',
         element:<About/>
+      },
+      {
+        path:'/contact',
+        element:<Contact/>
       },
       {
         path: '/admin',
